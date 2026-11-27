@@ -1,0 +1,16 @@
+name: Skrzynki
+main: pl.skrzynki.SkrzynkiPlugin
+version: 2.0
+api-version: '1.21'
+description: Skrzynki z nagrodami (GUI, animacja losowania, klucze) i animowane modele 3D
+commands:
+  skrzynia:
+    description: Komendy skrzynek
+    aliases: [skrzynka, skrzynki, skrzynie]
+    usage: /skrzynia
+  klucze:
+    description: Pokazuje Twoje klucze do skrzynek
+    usage: /klucze
+permissions:
+  skrzynki.admin: {default: op}
+  skrzynki.bypass: {default: false}

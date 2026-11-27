@@ -1,0 +1,33 @@
+# ===== Animacja modeli skrzynek (otwieranie/zamykanie) =====
+chest-animation:
+  cycle-seconds: 15        # dlugosc calego cyklu
+  open-at-seconds: 6       # po ilu sekundach cyklu skrzynka sie otwiera
+  close-at-seconds: 13     # po ilu sekundach cyklu sie zamyka (musi byc mniej niz cycle-seconds)
+
+# ===== Lucky Block (skok i obrot) =====
+lucky-block:
+  jump-min-seconds: 10
+  jump-max-seconds: 20
+
+# ===== Odbijanie graczy od skrzynek =====
+push:
+  distance: 0.5            # w jakiej odleglosci od krawedzi skrzynki gracz jest odbijany (bloki)
+  power: 0.35              # sila odbicia (0.2 = lekko, 0.6 = mocno)
+
+click-cooldown: 10         # cooldown klikniecia skrzynki w tickach (20 = 1 s)
+
+# ===== Klucze =====
+keys:
+  required: true           # czy do otwarcia skrzynki potrzebny jest klucz
+  info-command: "/portfel" # komenda pokazana na tabliczce "Informacja"
+
+# ===== Animacja losowania (rolka w GUI) =====
+roulette:
+  steps: 36                # ile razy przesunie sie rolka
+  min-delay-ticks: 1       # opoznienie na poczatku (mniej = szybciej)
+  max-delay-ticks: 9       # opoznienie na koncu (wiecej = wolniejsze hamowanie)
+
+# ===== Resource pack wysylany po wejsciu (puste url = nie wysylaj) =====
+resource-pack:
+  url: ""
+  sha1: "6f667e5ed95534d30a12f11cf71ea6f0cc3813ab"
